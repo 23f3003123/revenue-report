@@ -1,0 +1,12 @@
+Reproducible extraction instructions
+
+1. Open the assigned "Daily revenue" chart and note the Assignment ID.
+2. For each date button D01 to D12, click it and take a screenshot showing
+   the date label and the USD value (the value is drawn as an image).
+3. Give the screenshots to an AI assistant (Claude) with this instruction:
+   "For each screenshot, read the date code and the exact USD value shown
+   below the buttons. Do not estimate from the axis. Return JSON with keys
+   'assignment' and 'values' (date code -> integer)."
+4. Check each value by eye against its screenshot and against the point's
+   approximate height on the chart.
+5. Save the result as report.json.
