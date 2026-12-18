@@ -1,5 +1,3 @@
-
-# Daily revenue extraction
-
-- `report.json`: exact whole-dollar values for D01 to D12
-- `extract.txt`: reproducible extraction instructions
+# Daily revenue report
+Exact revenue for dates D01-D12, read from the chart's click-to-reveal values (whole USD).
+Output: report.json. Method: see extract.txt.
